@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run voice loop (Termux)",
+      "type": "shell",
+      "command": "python src/voice_loop.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Transcribe sample",
+      "type": "shell",
+      "command": "python src/asr_transcribe.py audio/in.wav",
+      "presentation": {"reveal": "silent"}
+    }
+  ]
+}

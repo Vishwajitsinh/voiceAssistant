@@ -1,0 +1,5 @@
+venv/
+models/
+audio/
+__pycache__/
+.env
